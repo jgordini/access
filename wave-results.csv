@@ -1,0 +1,20 @@
+Service Name,URL,Page Title,HTTP Status Code,AIM Score,Total Elements,All Item Count,Errors,Contrast Errors,Alerts,Features,Structural Elements,ARIA,Credits Remaining,WAVE Report,Description
+box,https://www.uab.edu/it/home/box,Box | IT,301,9.1,1214,363,4,0,10,19,68,262,,https://wave.webaim.org/report#https://www.uab.edu/it/home/box,No change
+email,https://www.uab.edu/it/home/tech-solutions/communication/email,Email | IT,200,9.1,1613,539,4,0,11,18,104,402,,https://wave.webaim.org/report#https://www.uab.edu/it/home/tech-solutions/communication/email,No change
+microsoft,https://www.uab.edu/it/home/tech-solutions/microsoft,Microsoft | IT,200,8.1,1253,415,7,1,15,31,70,291,,https://wave.webaim.org/report#https://www.uab.edu/it/home/tech-solutions/microsoft,Errors: 14→7 (-7); AIM: 7.2→8.1 (+0.9)
+wifi,https://www.uab.edu/it/home/tech-solutions/network/wifi,WiFi | IT,200,9,1545,489,4,0,19,21,98,347,,https://wave.webaim.org/report#https://www.uab.edu/it/home/tech-solutions/network/wifi,No change
+vpn,https://www.uab.edu/it/home/vpn,VPN | IT,301,9.1,1539,483,4,0,11,18,97,353,,https://wave.webaim.org/report#https://www.uab.edu/it/home/vpn,No change
+2-factor,https://www.uab.edu/it/home/2-factor,2-Factor | IT,301,9.1,1273,375,4,0,12,24,73,262,,https://wave.webaim.org/report#https://www.uab.edu/it/home/2-factor,No change
+onedrive,https://www.uab.edu/it/home/onedrive,OneDrive | IT,301,9.1,1534,498,4,0,11,18,100,365,,https://wave.webaim.org/report#https://www.uab.edu/it/home/onedrive,No change
+adobe,https://www.uab.edu/it/home/adobe,Adobe | IT,301,8.2,1250,399,4,1,14,24,70,286,,https://wave.webaim.org/report#https://www.uab.edu/it/home/adobe,No change
+tech-solutions,https://www.uab.edu/it/home/tech-solutions,TechSolutions | IT,200,7.5,1560,482,12,0,17,18,98,337,,https://wave.webaim.org/report#https://www.uab.edu/it/home/tech-solutions,No change
+cheaha,https://www.uab.edu/it/home/research-computing/cheaha,Cheaha | IT,200,9,1432,404,4,0,17,23,87,273,,https://wave.webaim.org/report#https://www.uab.edu/it/home/research-computing/cheaha,No change
+esignature,https://www.uab.edu/it/home/esignature,eSignature | IT,301,8.2,1294,433,4,3,14,21,77,314,,https://wave.webaim.org/report#https://www.uab.edu/it/home/esignature,No change
+uab-anywhere,https://www.uab.edu/it/home/tech-solutions/resources/uab-anywhere,UAB Anywhere | IT,200,9.1,1728,602,4,0,14,27,117,440,,https://wave.webaim.org/report#https://www.uab.edu/it/home/tech-solutions/resources/uab-anywhere,No change
+2fa-complete,https://www.uab.edu/it/home/2fa-complete,2-Factor Complete | IT,200,9.1,1146,332,4,0,11,18,59,240,,https://wave.webaim.org/report#https://www.uab.edu/it/home/2fa-complete,No change
+research-computing,https://www.uab.edu/it/home/research-computing,Research Computing | IT,200,9,1475,437,4,0,18,21,92,302,,https://wave.webaim.org/report#https://www.uab.edu/it/home/research-computing,No change
+remote-work,https://www.uab.edu/it/home/remote-work,Remote Work | IT,301,9,1622,541,4,0,17,31,101,388,,https://wave.webaim.org/report#https://www.uab.edu/it/home/remote-work,Errors: 15→4 (-11); AIM: 7.5→9.0 (+1.5)
+sharepoint,https://www.uab.edu/it/home/sharepoint,SharePoint | IT,301,9.2,1487,465,4,0,9,18,91,343,,https://wave.webaim.org/report#https://www.uab.edu/it/home/sharepoint,No change
+about,https://www.uab.edu/it/home/about,About | IT,200,9.1,1397,406,4,0,14,29,86,273,,https://wave.webaim.org/report#https://www.uab.edu/it/home/about,No change
+2-factor-faqs,https://www.uab.edu/it/home/security/2-factor/2fa-faqs,2 Factor FAQs | IT,200,9.1,1383,416,4,0,12,18,98,284,,https://wave.webaim.org/report#https://www.uab.edu/it/home/security/2-factor/2fa-faqs,No change
+teams,https://www.uab.edu/it/home/teams,Microsoft Teams | IT,301,8.9,1329,429,4,0,29,22,84,290,12,https://wave.webaim.org/report#https://www.uab.edu/it/home/teams,No change
